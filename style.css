@@ -1,0 +1,40 @@
+/* Same paper, ink, oxblood and handwriting as the app (src/theme/tokens.ts). Fonts are self-hosted so the site calls no third party. */
+@font-face{font-family:Playfair;src:url(fonts/playfair.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Caveat;src:url(fonts/caveat.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f3ecdd,#211b13);--card:light-dark(#faf5e9,#2a2218);--ink:light-dark(#3d3226,#f0e6d2);--soft:light-dark(#5f5140,#cfc0a6);--line:light-dark(#d5c9b2,#4b3f2d);--red:light-dark(#9a3b2e,#e08a78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif}
+h1,h2{font-family:Playfair,Georgia,serif;font-weight:600;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:25px;margin:40px 0 8px}
+p,ul{margin:0 0 14px}a{color:var(--red);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:20px}
+header{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding-block:16px}
+header .name{display:flex;gap:10px;align-items:center;margin-right:auto;font:600 20px Playfair,Georgia,serif;color:var(--ink);text-decoration:none}
+header img{width:40px;height:40px;border-radius:9px;display:block}
+header a:not(.name){padding:10px 0}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--soft);font-size:14px}
+.text{max-width:660px;padding-top:28px}.text h1{margin-bottom:10px}
+.date{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:480px){header{gap:6px 11px}header .name{font-size:15.5px;gap:7px}header img{display:none}header a:not(.name){font-size:14.5px}.soon{font-size:25px}}
+/* home */
+.hero{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center;padding-block:36px 56px}
+.lead{font-size:19px;color:var(--soft);margin:18px 0 22px;max-width:32em}
+.soon{font:600 28px/1.1 Caveat,cursive;color:var(--red)}
+.flip{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;perspective:1400px;transform:rotate(-3deg)}
+.flip>span{display:grid;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.7,.3,1)}
+.flip[aria-pressed=true]>span{transform:rotateY(180deg)}
+.side{grid-area:1/1;aspect-ratio:3/2;border-radius:6px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#f3e4c1;box-shadow:0 14px 34px rgb(61 50 38/.28)}
+.front{padding:4%}.front img{width:100%;height:100%;object-fit:cover;display:block}
+.back{transform:rotateY(180deg);color:#3d3226;display:grid;grid-template-columns:3fr 2fr;text-align:left;padding:6% 5%;font:600 clamp(19px,2.6vw,29px)/1.2 Caveat,cursive}
+.back>span+span{border-left:2px solid #c9bda6;margin-left:12%;padding-left:12%}
+.back img{width:72%;aspect-ratio:4/5;object-fit:cover;border:5px solid #f7ecd0;box-shadow:0 1px 4px rgb(61 50 38/.35);margin:0 0 12% auto;display:block}
+.hint{text-align:center;margin:26px 0 0;font-size:15px;color:var(--soft)}
+.band{background:#8f3527;color:#fdf8ec}.band .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 44px;padding-block:48px}
+.band h2{margin:0 0 6px;font-size:24px}.band p{margin:0}
+.found{padding-top:52px}.found p{max-width:42em}.found h2{margin-top:0;font-size:30px}
+@media(max-width:780px){.hero{grid-template-columns:1fr;gap:34px;padding-block:20px 44px}.band .wrap{grid-template-columns:1fr}}
