@@ -1,0 +1,2714 @@
+{
+ "search": {
+  "status": 200,
+  "type": "application/json",
+  "bytes": 36966,
+  "body": {
+   "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/collections/photochrom-prints/?c=5&fo=json&sp=4",
+    "next": "https://www.loc.gov/collections/photochrom-prints/?c=5&fo=json&sp=2",
+    "of": 7496,
+    "page_list": [
+     {
+      "number": 1,
+      "url": null
+     },
+     {
+      "number": 2,
+      "url": "https://www.loc.gov/collections/photochrom-prints/?c=5&fo=json&sp=2"
+     },
+     {
+      "number": 3,
+      "url": "https://www.loc.gov/collections/photochrom-prints/?c=5&fo=json&sp=3"
+     },
+     {
+      "number": "...",
+      "url": "https://www.loc.gov/collections/photochrom-prints/?c=5&fo=json&sp=4"
+     }
+    ],
+    "perpage": 5,
+    "perpage_options": [
+     25,
+     50,
+     100,
+     150
+    ],
+    "previous": null,
+    "results": "1 - 5",
+    "to": 5,
+    "total": 1500
+   },
+   "results": [
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/pgz/item/2002717350/",
+      "http://www.loc.gov/item/2002717350/",
+      "http://www.loc.gov/pictures/item/2002717350/",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.07735",
+      "http://www.loc.gov/resource/ppmsc.07735/",
+      "http://lccn.loc.gov/2002717350"
+     ],
+     "campaigns": [],
+     "date": "1890-01-01",
+     "dates": [
+      "1890"
+     ],
+     "description": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T22:59:46.153Z",
+     "group": [
+      "pgz",
+      "catalog-split-11",
+      "catalog",
+      "photochrom",
+      "main-catalog-split-11",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/2002717350/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735_150px.jpg#h=150&w=113",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735t.gif#h=150&w=113",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735r.jpg#h=640&w=482",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735v.jpg#h=1024&w=771"
+     ],
+     "index": 1,
+     "item": {
+      "call_number": "LOT 13406, no. 001 [item] [P&P]",
+      "control_number": "2002717350",
+      "created": "2016-04-21 10:10:50",
+      "created_published": "[between ca. 1890 and ca. 1900].",
+      "created_published_date": "[between ca. 1890 and ca. 1900].",
+      "date": "[between ca. 1890 and ca. 1900].",
+      "digital_id": [
+       "ppmsc 07735 //hdl.loc.gov/loc.pnp/ppmsc.07735"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Photochrom%20prints--Color--1890-1900.&co=pgz",
+        "title": "Photochrom prints--Color--1890-1900."
+       }
+      ],
+      "genre": [
+       "Photochrom prints--Color--1890-1900"
+      ],
+      "id": "2002717350",
+      "link": "//www.loc.gov/pictures/item/2002717350/",
+      "marc": "//www.loc.gov/pictures/item/2002717350/marc/",
+      "medium": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "medium_brief": "1 photomechanical print :",
+      "mediums": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "modified": "2016-04-21 10:10:50",
+      "notes": [
+       "Title from the Detroit Publishing Co., catalogue J foreign section. Detroit, Mich. : Detroit Photographic Company, 1905..",
+       "Print no. \"12066\".",
+       "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+       "Forms part of: Views of Ireland in the Photochrom print collection."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/2002717350",
+       "https://www.loc.gov/item/12883388"
+      ],
+      "part_of": "Views of Ireland",
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Northern%20Ireland--County%20Antrim&co=pgz",
+        "longitude": "",
+        "title": "Northern Ireland--County Antrim"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsc-07735 (digital file from original)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/ppmsc.07735"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735r.jpg",
+      "sort_date": "1890",
+      "source_collection": [
+       "Views of Ireland"
+      ],
+      "source_created": "2002-08-05 00:00:00",
+      "source_modified": "2010-02-27 20:03:58",
+      "subject_headings": [
+       "Northern Ireland--County Antrim.",
+       "Northern Ireland--County Antrim"
+      ],
+      "subjects": [
+       "Northern Ireland--County Antrim"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735_150px.jpg",
+      "title": "[Fall in Glenariff. County Antrim, Ireland]"
+     },
+     "language": [
+      "english"
+     ],
+     "location": [
+      "northern ireland",
+      "county antrim"
+     ],
+     "location_country": [
+      "northern ireland"
+     ],
+     "location_county": [
+      "county antrim"
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "http://www.loc.gov/item/12883388",
+      "2002717350",
+      "http://www.loc.gov/item/2002717350",
+      "2010-02-27t20:03:58"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/2002717350",
+      "http://www.loc.gov/item/12883388"
+     ],
+     "number_lccn": [
+      "2002717350"
+     ],
+     "number_source_modified": [
+      "2010-02-27t20:03:58"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "photochrom prints",
+      "catalog",
+      "prints & photographs online catalog (library of congress)",
+      "lot 13406",
+      "prints and photographs division"
+     ],
+     "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 13406&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=pgz&pk=2002717350&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "digital file from  original",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/07700/07735_150px.jpg",
+       "url": "https://www.loc.gov/resource/ppmsc.07735/"
+      }
+     ],
+     "shelf_id": "LOT 13406, no. 001 [item] [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "northern ireland",
+      "county antrim",
+      "color",
+      "photochrom prints"
+     ],
+     "timestamp": "2022-04-30T22:14:07.531Z",
+     "title": "[Fall in Glenariff. County Antrim, Ireland]",
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/2002717350/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/pgz/item/2002717351/",
+      "http://www.loc.gov/item/2002717351/",
+      "http://www.loc.gov/pictures/item/2002717351/",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.09829",
+      "http://www.loc.gov/resource/ppmsc.09829/",
+      "http://lccn.loc.gov/2002717351"
+     ],
+     "campaigns": [],
+     "date": "1890-01-01",
+     "dates": [
+      "1890"
+     ],
+     "description": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T22:59:46.153Z",
+     "group": [
+      "pgz",
+      "catalog-split-12",
+      "catalog",
+      "photochrom",
+      "main-catalog-split-12",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/2002717351/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829_150px.jpg#h=113&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829t.gif#h=113&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829r.jpg#h=481&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829v.jpg#h=769&w=1024"
+     ],
+     "index": 2,
+     "item": {
+      "call_number": "LOT 13406, no. 002 [item] [P&P]",
+      "control_number": "2002717351",
+      "created": "2016-04-20 15:08:22",
+      "created_published": "[between ca. 1890 and ca. 1900].",
+      "created_published_date": "[between ca. 1890 and ca. 1900].",
+      "date": "[between ca. 1890 and ca. 1900].",
+      "digital_id": [
+       "ppmsc 09829 //hdl.loc.gov/loc.pnp/ppmsc.09829"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Photochrom%20prints--Color--1890-1900.&co=pgz",
+        "title": "Photochrom prints--Color--1890-1900."
+       }
+      ],
+      "genre": [
+       "Photochrom prints--Color--1890-1900"
+      ],
+      "id": "2002717351",
+      "link": "//www.loc.gov/pictures/item/2002717351/",
+      "marc": "//www.loc.gov/pictures/item/2002717351/marc/",
+      "medium": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "medium_brief": "1 photomechanical print :",
+      "mediums": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "modified": "2016-04-20 15:08:23",
+      "notes": [
+       "Title from the Detroit Publishing Co., catalogue J foreign section. Detroit, Mich. : Detroit Photographic Company, 1905..",
+       "Print no. \"12067\".",
+       "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+       "Forms part of: Views of Ireland in the Photochrom print collection."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/2002717351",
+       "https://www.loc.gov/item/12883414"
+      ],
+      "part_of": "Views of Ireland",
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Northern%20Ireland--County%20Antrim&co=pgz",
+        "longitude": "",
+        "title": "Northern Ireland--County Antrim"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsc-09829 (digital file from original)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/ppmsc.09829"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829r.jpg",
+      "sort_date": "1890",
+      "source_collection": [
+       "Views of Ireland"
+      ],
+      "source_created": "2002-08-05 00:00:00",
+      "source_modified": "2010-02-27 20:05:08",
+      "subject_headings": [
+       "Northern Ireland--County Antrim.",
+       "Northern Ireland--County Antrim"
+      ],
+      "subjects": [
+       "Northern Ireland--County Antrim"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829_150px.jpg",
+      "title": "[Rustic Bridge in Glenariff. County Antrim, Ireland]"
+     },
+     "language": [
+      "english"
+     ],
+     "location": [
+      "northern ireland",
+      "county antrim"
+     ],
+     "location_country": [
+      "northern ireland"
+     ],
+     "location_county": [
+      "county antrim"
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "2010-02-27t20:05:08",
+      "http://www.loc.gov/item/12883414",
+      "2002717351",
+      "http://www.loc.gov/item/2002717351"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/2002717351",
+      "http://www.loc.gov/item/12883414"
+     ],
+     "number_lccn": [
+      "2002717351"
+     ],
+     "number_source_modified": [
+      "2010-02-27t20:05:08"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "photochrom prints",
+      "catalog",
+      "prints & photographs online catalog (library of congress)",
+      "lot 13406",
+      "prints and photographs division"
+     ],
+     "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 13406&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=pgz&pk=2002717351&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "digital file from  original",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09829_150px.jpg",
+       "url": "https://www.loc.gov/resource/ppmsc.09829/"
+      }
+     ],
+     "shelf_id": "LOT 13406, no. 002 [item] [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "northern ireland",
+      "county antrim",
+      "color",
+      "photochrom prints"
+     ],
+     "timestamp": "2022-04-30T22:14:07.531Z",
+     "title": "[Rustic Bridge in Glenariff. County Antrim, Ireland]",
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/2002717351/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/pgz/item/2002717352/",
+      "http://www.loc.gov/item/2002717352/",
+      "http://www.loc.gov/pictures/item/2002717352/",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.09830",
+      "http://www.loc.gov/resource/ppmsc.09830/",
+      "http://lccn.loc.gov/2002717352"
+     ],
+     "campaigns": [],
+     "date": "1890-01-01",
+     "dates": [
+      "1890"
+     ],
+     "description": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T22:59:46.153Z",
+     "group": [
+      "pgz",
+      "catalog-split-13",
+      "catalog",
+      "photochrom",
+      "main-catalog-split-13",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/2002717352/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830_150px.jpg#h=112&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830t.gif#h=112&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830r.jpg#h=476&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830v.jpg#h=762&w=1024"
+     ],
+     "index": 3,
+     "item": {
+      "call_number": "LOT 13406, no. 003 [item] [P&P]",
+      "control_number": "2002717352",
+      "created": "2016-04-20 15:08:24",
+      "created_published": "[between ca. 1890 and ca. 1900].",
+      "created_published_date": "[between ca. 1890 and ca. 1900].",
+      "date": "[between ca. 1890 and ca. 1900].",
+      "digital_id": [
+       "ppmsc 09830 //hdl.loc.gov/loc.pnp/ppmsc.09830"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Photochrom%20prints--Color--1890-1900.&co=pgz",
+        "title": "Photochrom prints--Color--1890-1900."
+       }
+      ],
+      "genre": [
+       "Photochrom prints--Color--1890-1900"
+      ],
+      "id": "2002717352",
+      "link": "//www.loc.gov/pictures/item/2002717352/",
+      "marc": "//www.loc.gov/pictures/item/2002717352/marc/",
+      "medium": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "medium_brief": "1 photomechanical print :",
+      "mediums": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "modified": "2016-04-20 15:08:25",
+      "notes": [
+       "Title from the Detroit Publishing Co., catalogue J foreign section. Detroit, Mich. : Detroit Photographic Company, 1905..",
+       "Print no. \"12068\".",
+       "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+       "Forms part of: Views of Ireland in the Photochrom print collection."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/2002717352",
+       "https://www.loc.gov/item/12883520"
+      ],
+      "part_of": "Views of Ireland",
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Northern%20Ireland--County%20Antrim&co=pgz",
+        "longitude": "",
+        "title": "Northern Ireland--County Antrim"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsc-09830 (digital file from original)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/ppmsc.09830"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830r.jpg",
+      "sort_date": "1890",
+      "source_collection": [
+       "Views of Ireland"
+      ],
+      "source_created": "2002-08-05 00:00:00",
+      "source_modified": "2010-02-27 20:06:13",
+      "subject_headings": [
+       "Northern Ireland--County Antrim.",
+       "Northern Ireland--County Antrim"
+      ],
+      "subjects": [
+       "Northern Ireland--County Antrim"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830_150px.jpg",
+      "title": "[Glenariff. County Antrim, Ireland]"
+     },
+     "language": [
+      "english"
+     ],
+     "location": [
+      "northern ireland",
+      "county antrim"
+     ],
+     "location_country": [
+      "northern ireland"
+     ],
+     "location_county": [
+      "county antrim"
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "http://www.loc.gov/item/12883520",
+      "2010-02-27t20:06:13",
+      "2002717352",
+      "http://www.loc.gov/item/2002717352"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/2002717352",
+      "http://www.loc.gov/item/12883520"
+     ],
+     "number_lccn": [
+      "2002717352"
+     ],
+     "number_source_modified": [
+      "2010-02-27t20:06:13"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "photochrom prints",
+      "catalog",
+      "prints & photographs online catalog (library of congress)",
+      "lot 13406",
+      "prints and photographs division"
+     ],
+     "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 13406&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=pgz&pk=2002717352&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "digital file from  original",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09830_150px.jpg",
+       "url": "https://www.loc.gov/resource/ppmsc.09830/"
+      }
+     ],
+     "shelf_id": "LOT 13406, no. 003 [item] [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "northern ireland",
+      "county antrim",
+      "color",
+      "photochrom prints"
+     ],
+     "timestamp": "2022-04-30T22:14:07.531Z",
+     "title": "[Glenariff. County Antrim, Ireland]",
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/2002717352/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/pgz/item/2002717353/",
+      "http://www.loc.gov/item/2002717353/",
+      "http://www.loc.gov/pictures/item/2002717353/",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.09831",
+      "http://www.loc.gov/resource/ppmsc.09831/",
+      "http://lccn.loc.gov/2002717353"
+     ],
+     "campaigns": [],
+     "date": "1890-01-01",
+     "dates": [
+      "1890"
+     ],
+     "description": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T22:59:46.153Z",
+     "group": [
+      "pgz",
+      "catalog-split-14",
+      "catalog",
+      "photochrom",
+      "main-catalog-split-14",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/2002717353/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831_150px.jpg#h=150&w=112",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831t.gif#h=150&w=112",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831r.jpg#h=640&w=478",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831v.jpg#h=1024&w=765"
+     ],
+     "index": 4,
+     "item": {
+      "call_number": "LOT 13406, no. 004 [item] [P&P]",
+      "control_number": "2002717353",
+      "created": "2016-04-20 15:08:25",
+      "created_published": "[between ca. 1890 and ca. 1900].",
+      "created_published_date": "[between ca. 1890 and ca. 1900].",
+      "date": "[between ca. 1890 and ca. 1900].",
+      "digital_id": [
+       "ppmsc 09831 //hdl.loc.gov/loc.pnp/ppmsc.09831"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Photochrom%20prints--Color--1890-1900.&co=pgz",
+        "title": "Photochrom prints--Color--1890-1900."
+       }
+      ],
+      "genre": [
+       "Photochrom prints--Color--1890-1900"
+      ],
+      "id": "2002717353",
+      "link": "//www.loc.gov/pictures/item/2002717353/",
+      "marc": "//www.loc.gov/pictures/item/2002717353/marc/",
+      "medium": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "medium_brief": "1 photomechanical print :",
+      "mediums": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "modified": "2016-04-20 15:08:25",
+      "notes": [
+       "Title from the Detroit Publishing Co., catalogue J foreign section. Detroit, Mich. : Detroit Photographic Company, 1905..",
+       "Print no. \"12079\".",
+       "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+       "Forms part of: Views of Ireland in the Photochrom print collection."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/2002717353",
+       "https://www.loc.gov/item/12883558"
+      ],
+      "part_of": "Views of Ireland",
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Northern%20Ireland--County%20Antrim&co=pgz",
+        "longitude": "",
+        "title": "Northern Ireland--County Antrim"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsc-09831 (digital file from original)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/ppmsc.09831"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831r.jpg",
+      "sort_date": "1890",
+      "source_collection": [
+       "Views of Ireland"
+      ],
+      "source_created": "2002-08-05 00:00:00",
+      "source_modified": "2010-02-27 20:04:06",
+      "subject_headings": [
+       "Northern Ireland--County Antrim.",
+       "Northern Ireland--County Antrim"
+      ],
+      "subjects": [
+       "Northern Ireland--County Antrim"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831_150px.jpg",
+      "title": "[Ess-na-Crub Fall. Glenariff. County Antrim, Ireland]"
+     },
+     "language": [
+      "english"
+     ],
+     "location": [
+      "northern ireland",
+      "county antrim"
+     ],
+     "location_country": [
+      "northern ireland"
+     ],
+     "location_county": [
+      "county antrim"
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "http://www.loc.gov/item/12883558",
+      "2002717353",
+      "2010-02-27t20:04:06",
+      "http://www.loc.gov/item/2002717353"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/2002717353",
+      "http://www.loc.gov/item/12883558"
+     ],
+     "number_lccn": [
+      "2002717353"
+     ],
+     "number_source_modified": [
+      "2010-02-27t20:04:06"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "photochrom prints",
+      "catalog",
+      "prints & photographs online catalog (library of congress)",
+      "lot 13406",
+      "prints and photographs division"
+     ],
+     "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 13406&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=pgz&pk=2002717353&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "digital file from original",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09831_150px.jpg",
+       "url": "https://www.loc.gov/resource/ppmsc.09831/"
+      }
+     ],
+     "shelf_id": "LOT 13406, no. 004 [item] [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "northern ireland",
+      "county antrim",
+      "color",
+      "photochrom prints"
+     ],
+     "timestamp": "2022-04-30T22:14:07.531Z",
+     "title": "[Ess-na-Crub Fall. Glenariff. County Antrim, Ireland]",
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/2002717353/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/pgz/item/2002717354/",
+      "http://www.loc.gov/item/2002717354/",
+      "http://www.loc.gov/pictures/item/2002717354/",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.09832",
+      "http://www.loc.gov/resource/ppmsc.09832/",
+      "http://lccn.loc.gov/2002717354"
+     ],
+     "campaigns": [],
+     "date": "1890-01-01",
+     "dates": [
+      "1890"
+     ],
+     "description": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T22:59:46.153Z",
+     "group": [
+      "pgz",
+      "catalog-split-15",
+      "catalog",
+      "photochrom",
+      "main-catalog-split-15",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/2002717354/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832_150px.jpg#h=112&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832t.gif#h=112&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832r.jpg#h=478&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832v.jpg#h=764&w=1024"
+     ],
+     "index": 5,
+     "item": {
+      "call_number": "LOT 13406, no. 005 [item] [P&P]",
+      "control_number": "2002717354",
+      "created": "2016-04-21 02:54:38",
+      "created_published": "[between ca. 1890 and ca. 1900].",
+      "created_published_date": "[between ca. 1890 and ca. 1900].",
+      "date": "[between ca. 1890 and ca. 1900].",
+      "digital_id": [
+       "ppmsc 09832 //hdl.loc.gov/loc.pnp/ppmsc.09832"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Photochrom%20prints--Color--1890-1900.&co=pgz",
+        "title": "Photochrom prints--Color--1890-1900."
+       }
+      ],
+      "genre": [
+       "Photochrom prints--Color--1890-1900"
+      ],
+      "id": "2002717354",
+      "link": "//www.loc.gov/pictures/item/2002717354/",
+      "marc": "//www.loc.gov/pictures/item/2002717354/marc/",
+      "medium": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "medium_brief": "1 photomechanical print :",
+      "mediums": [
+       "1 photomechanical print : photochrom, color."
+      ],
+      "modified": "2016-04-21 02:54:38",
+      "notes": [
+       "Title from the Detroit Publishing Co., catalogue J foreign section. Detroit, Mich. : Detroit Photographic Company, 1905..",
+       "Print no. \"12069\".",
+       "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+       "Forms part of: Views of Ireland in the Photochrom print collection."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/2002717354",
+       "https://www.loc.gov/item/12883576"
+      ],
+      "part_of": "Views of Ireland",
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Northern%20Ireland--County%20Antrim&co=pgz",
+        "longitude": "",
+        "title": "Northern Ireland--County Antrim"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsc-09832 (digital file from original)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/ppmsc.09832"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832r.jpg",
+      "sort_date": "1890",
+      "source_collection": [
+       "Views of Ireland"
+      ],
+      "source_created": "2002-08-05 00:00:00",
+      "source_modified": "2010-02-27 20:05:30",
+      "subject_headings": [
+       "Northern Ireland--County Antrim.",
+       "Northern Ireland--County Antrim"
+      ],
+      "subjects": [
+       "Northern Ireland--County Antrim"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832_150px.jpg",
+      "title": "[Rope Bridge, Carrick-a-Rede. County Antrim, Ireland]"
+     },
+     "language": [
+      "english"
+     ],
+     "location": [
+      "northern ireland",
+      "county antrim"
+     ],
+     "location_country": [
+      "northern ireland"
+     ],
+     "location_county": [
+      "county antrim"
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "2010-02-27t20:05:30",
+      "http://www.loc.gov/item/12883576",
+      "2002717354",
+      "http://www.loc.gov/item/2002717354"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/2002717354",
+      "http://www.loc.gov/item/12883576"
+     ],
+     "number_lccn": [
+      "2002717354"
+     ],
+     "number_source_modified": [
+      "2010-02-27t20:05:30"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "photochrom prints",
+      "catalog",
+      "prints & photographs online catalog (library of congress)",
+      "lot 13406",
+      "prints and photographs division"
+     ],
+     "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 13406&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=pgz&pk=2002717354&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "digital file from  original",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/09800/09832_150px.jpg",
+       "url": "https://www.loc.gov/resource/ppmsc.09832/"
+      }
+     ],
+     "shelf_id": "LOT 13406, no. 005 [item] [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "northern ireland",
+      "county antrim",
+      "color",
+      "photochrom prints"
+     ],
+     "timestamp": "2022-04-30T22:14:07.531Z",
+     "title": "[Rope Bridge, Carrick-a-Rede. County Antrim, Ireland]",
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/2002717354/"
+    }
+   ]
+  }
+ },
+ "posters": {
+  "status": 200,
+  "type": "application/json",
+  "bytes": 42378,
+  "body": {
+   "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/collections/works-progress-administration-posters/?c=5&fo=json&sp=4",
+    "next": "https://www.loc.gov/collections/works-progress-administration-posters/?c=5&fo=json&sp=2",
+    "of": 931,
+    "page_list": [
+     {
+      "number": 1,
+      "url": null
+     },
+     {
+      "number": 2,
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/?c=5&fo=json&sp=2"
+     },
+     {
+      "number": 3,
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/?c=5&fo=json&sp=3"
+     },
+     {
+      "number": "...",
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/?c=5&fo=json&sp=4"
+     }
+    ],
+    "perpage": 5,
+    "perpage_options": [
+     25,
+     50,
+     100,
+     150
+    ],
+    "previous": null,
+    "results": "1 - 5",
+    "to": 5,
+    "total": 187
+   },
+   "results": [
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98518971/",
+      "http://www.loc.gov/item/98518971/",
+      "http://www.loc.gov/pictures/item/98518971/",
+      "https://hdl.loc.gov/loc.pnp/cph.3b49078",
+      "http://www.loc.gov/resource/cph.3b49078/",
+      "http://lccn.loc.gov/98518971"
+     ],
+     "campaigns": [],
+     "contributor": [
+      "federal art project"
+     ],
+     "date": "1941-01-01",
+     "description": [
+      "1 print on board (poster) : silkscreen, color. | Poster encouraging voluntary participation in civilian defense, showing airplane flying over outline of Alabama."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T23:01:19.284Z",
+     "group": [
+      "wpapos",
+      "catalog-split-00",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-00",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/98518971/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078_150px.jpg#h=150&w=117",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078t.gif#h=150&w=117",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078r.jpg#h=640&w=498"
+     ],
+     "index": 1,
+     "item": {
+      "call_number": "POS - WPA - ALA .W46, no. 1 (D size) [P&P]",
+      "contributor_names": [
+       "Federal Art Project, sponsor "
+      ],
+      "contributors": [
+       "Federal Art Project, sponsor."
+      ],
+      "control_number": "98518971",
+      "created": "2016-04-21 06:01:14",
+      "created_published": "[Alabama : WPA War Services, between 1941 and 1943]",
+      "created_published_date": "between 1941 and 1943]",
+      "creators": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project&co=wpapos",
+        "role": "sponsor",
+        "title": "Federal Art Project"
+       }
+      ],
+      "date": "between 1941 and 1943]",
+      "digital_id": [
+       "cph 3b49078 //hdl.loc.gov/loc.pnp/cph.3b49078"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.&co=wpapos",
+        "title": "Screen prints--Color--1940-1950."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=War%20posters--1940-1950.&co=wpapos",
+        "title": "War posters--1940-1950."
+       }
+      ],
+      "genre": [
+       "War posters--1940-1950",
+       "Screen prints--Color--1940-1950"
+      ],
+      "id": "98518971",
+      "language": [
+       "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/98518971/",
+      "location": [
+       "Alabama"
+      ],
+      "marc": "//www.loc.gov/pictures/item/98518971/marc/",
+      "medium": [
+       "1 print on board (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print on board (poster) :",
+      "mediums": [
+       "1 print on board (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-21 06:01:15",
+      "notes": [
+       "Work Projects Administration Poster Collection (Library of Congress).",
+       "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 270"
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/98518971",
+       "https://www.loc.gov/item/11725119"
+      ],
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Alabama&co=wpapos",
+        "longitude": "",
+        "title": "Alabama"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-1178 (color film copy slide)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/cph.3b49078"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078r.jpg",
+      "sort_date": "1941",
+      "source_created": "1998-11-10 00:00:00",
+      "source_modified": "2007-11-15 10:52:46",
+      "stmt_of_responsibility": "Welch.",
+      "subject_headings": [
+       "World War, 1939-1945--Civil defense--Alabama.",
+       "War work--Alabama--1940-1950.",
+       "Alabama"
+      ],
+      "subjects": [
+       "World War, 1939-1945--Civil defense--Alabama",
+       "War work--Alabama--1940-1950"
+      ],
+      "summary": "Poster encouraging voluntary participation in civilian defense, showing airplane flying over outline of Alabama.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078_150px.jpg",
+      "title": "Volunteer civilian defense"
+     },
+     "language": [
+      "english"
+     ],
+     "latlong": [
+      30.3629775,
+      -88.1147216
+     ],
+     "location": [
+      "alabama"
+     ],
+     "location_str": "",
+     "locations": [
+      [
+       {
+        "geometry": [
+         "type",
+         "coordinates"
+        ],
+        "properties": [
+         "is_composite",
+         "name",
+         "area",
+         "importance",
+         "is_primary",
+         "alternate",
+         "id",
+         "admin",
+         "feature_code",
+         "feature_code_name",
+         "timeframe",
+         "uris",
+         "population"
+        ],
+        "type": "Feature"
+       }
+      ]
+     ],
+     "lonlat": [
+      -88.1147216,
+      30.3629775
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "2007-11-15t10:52:46",
+      "http://www.loc.gov/item/11725119",
+      "98518971",
+      "http://www.loc.gov/item/98518971"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/98518971",
+      "http://www.loc.gov/item/11725119"
+     ],
+     "number_lccn": [
+      "98518971"
+     ],
+     "number_source_modified": [
+      "2007-11-15t10:52:46"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "prints and photographs division",
+      "american memory",
+      "prints & photographs online catalog (library of congress)",
+      "catalog",
+      "by the people, for the people: posters from the wpa, 1936-1943",
+      "posters: wpa posters"
+     ],
+     "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98518971&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "color film copy slide",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49078_150px.jpg",
+       "url": "https://www.loc.gov/resource/cph.3b49078/"
+      }
+     ],
+     "shelf_id": "POS - WPA - ALA .W46, no. 1 (D size) [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "color",
+      "war posters",
+      "world war",
+      "civil defense",
+      "war work",
+      "screen prints",
+      "alabama"
+     ],
+     "timestamp": "2023-01-04T16:13:12.702Z",
+     "title": "Volunteer civilian defense",
+     "type": [
+      "still image"
+     ],
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/98518971/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98507320/",
+      "http://www.loc.gov/item/98507320/",
+      "http://www.loc.gov/pictures/item/98507320/",
+      "https://hdl.loc.gov/loc.pnp/cph.3f05146",
+      "http://www.loc.gov/resource/cph.3f05146/",
+      "http://lccn.loc.gov/98507320"
+     ],
+     "campaigns": [],
+     "contributor": [
+      "federal theatre project (u.s.)",
+      "hopwood, avery"
+     ],
+     "date": "1936-01-01",
+     "description": [
+      "1 print (poster) : silkscreen, color. | Poster for Federal Theatre Project presentation of \"The Alarm Clock\" at the Mason Opera House, showing foot wrapped in bandages."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T23:01:15.957Z",
+     "group": [
+      "wpapos",
+      "catalog-split-02",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-02",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/98507320/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146t.gif#h=150&w=101",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146_150px.jpg#h=150&w=102",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146r.jpg#h=640&w=433",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146v.jpg#h=1024&w=693"
+     ],
+     "index": 2,
+     "item": {
+      "call_number": "POS - WPA - CA .01 .A53, no. 1 (B size) [P&P]",
+      "contributor_names": [
+       "Hopwood, Avery, 1882-1928.,  ",
+       "Federal Theatre Project (U.S.), sponsor "
+      ],
+      "contributors": [
+       "Hopwood, Avery, 1882-1928.",
+       "Federal Theatre Project (U.S.), sponsor."
+      ],
+      "control_number": "98507320",
+      "created": "2016-04-21 09:41:03",
+      "created_published": "[California : Federal Art Project, between 1936 and 1938]",
+      "created_published_date": "between 1936 and 1938]",
+      "creators": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Hopwood%2C%20Avery%2C%201882-1928.&co=wpapos",
+        "role": "",
+        "title": "Hopwood, Avery, 1882-1928."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29&co=wpapos",
+        "role": "sponsor",
+        "title": "Federal Theatre Project (U.S.)"
+       }
+      ],
+      "date": "between 1936 and 1938]",
+      "digital_id": [
+       "cph 3f05146 //hdl.loc.gov/loc.pnp/cph.3f05146"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+        "title": "Screen prints--Color--1930-1940."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.&co=wpapos",
+        "title": "Theatrical posters--1930-1940."
+       }
+      ],
+      "genre": [
+       "Theatrical posters--1930-1940",
+       "Screen prints--Color--1930-1940"
+      ],
+      "id": "98507320",
+      "link": "//www.loc.gov/pictures/item/98507320/",
+      "location": [
+       "California"
+      ],
+      "marc": "//www.loc.gov/pictures/item/98507320/marc/",
+      "medium": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print (poster) :",
+      "mediums": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-21 09:41:03",
+      "notes": [
+       "Work Projects Administration Poster Collection (Library of Congress)."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/98507320",
+       "https://www.loc.gov/item/11714551"
+      ],
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=California&co=wpapos",
+        "longitude": "",
+        "title": "California"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-5146 (color film copy slide)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/cph.3f05146"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146r.jpg",
+      "sort_date": "1936",
+      "source_created": "1998-05-06 00:00:00",
+      "source_modified": "2007-10-04 15:39:21",
+      "subject_headings": [
+       "Comedies--1930-1940.",
+       "Theatrical productions--California--1930-1940.",
+       "California"
+      ],
+      "subjects": [
+       "Comedies--1930-1940",
+       "Theatrical productions--California--1930-1940"
+      ],
+      "summary": "Poster for Federal Theatre Project presentation of \"The Alarm Clock\" at the Mason Opera House, showing foot wrapped in bandages.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146_150px.jpg",
+      "title": "\"The alarm clock\" by Avery Hopwood"
+     },
+     "language": [
+      "english"
+     ],
+     "latlong": [
+      9.93333,
+      -84.06667
+     ],
+     "location": [
+      "california"
+     ],
+     "location_str": "",
+     "locations": [
+      [
+       {
+        "geometry": [
+         "type",
+         "coordinates"
+        ],
+        "properties": [
+         "is_composite",
+         "name",
+         "area",
+         "importance",
+         "is_primary",
+         "alternate",
+         "id",
+         "admin",
+         "feature_code",
+         "feature_code_name",
+         "timeframe",
+         "uris",
+         "population"
+        ],
+        "type": "Feature"
+       }
+      ]
+     ],
+     "lonlat": [
+      -84.06667,
+      9.93333
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "2007-10-04t15:39:21",
+      "98507320",
+      "http://www.loc.gov/item/98507320",
+      "http://www.loc.gov/item/11714551"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/98507320",
+      "http://www.loc.gov/item/11714551"
+     ],
+     "number_lccn": [
+      "98507320"
+     ],
+     "number_source_modified": [
+      "2007-10-04t15:39:21"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "prints and photographs division",
+      "american memory",
+      "prints & photographs online catalog (library of congress)",
+      "catalog",
+      "by the people, for the people: posters from the wpa, 1936-1943",
+      "posters: wpa posters"
+     ],
+     "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98507320&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "color film copy slide",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05146_150px.jpg",
+       "url": "https://www.loc.gov/resource/cph.3f05146/"
+      }
+     ],
+     "shelf_id": "POS - WPA - CA .01 .A53, no. 1 (B size) [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "color",
+      "california",
+      "theatrical productions",
+      "comedies",
+      "screen prints",
+      "theatrical posters"
+     ],
+     "timestamp": "2023-01-04T16:12:06.699Z",
+     "title": "\"The alarm clock\" by Avery Hopwood",
+     "type": [
+      "still image"
+     ],
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/98507320/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/92500652/",
+      "http://www.loc.gov/item/92500652/",
+      "http://www.loc.gov/pictures/item/92500652/",
+      "https://hdl.loc.gov/loc.pnp/cph.3f03738",
+      "http://www.loc.gov/resource/cph.3f03738/",
+      "http://lccn.loc.gov/92500652"
+     ],
+     "campaigns": [],
+     "contributor": [
+      "federal theatre project (u.s.)",
+      "howard, sidney coe"
+     ],
+     "date": "1938-01-01",
+     "description": [
+      "1 print (poster) : silkscreen, color. | Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T23:01:15.427Z",
+     "group": [
+      "wpapos",
+      "catalog-split-13",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-13",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/92500652/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738t.gif#h=150&w=102",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738_150px.jpg#h=150&w=103",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738r.jpg#h=640&w=437",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738v.jpg#h=1024&w=700"
+     ],
+     "index": 3,
+     "item": {
+      "call_number": "POS - WPA - CA .01 .A534, no. 1 (B size) [P&P]",
+      "contributor_names": [
+       "Howard, Sidney Coe, 1891-1939.,  ",
+       "Federal Theatre Project (U.S.), sponsor "
+      ],
+      "contributors": [
+       "Howard, Sidney Coe, 1891-1939.",
+       "Federal Theatre Project (U.S.), sponsor."
+      ],
+      "control_number": "92500652",
+      "created": "2016-04-21 05:38:50",
+      "created_published": "[Los Angeles : Federal Art Project, 1938]",
+      "created_published_date": "1938]",
+      "creators": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Howard%2C%20Sidney%20Coe%2C%201891-1939.&co=wpapos",
+        "role": "",
+        "title": "Howard, Sidney Coe, 1891-1939."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29&co=wpapos",
+        "role": "sponsor",
+        "title": "Federal Theatre Project (U.S.)"
+       }
+      ],
+      "date": "1938]",
+      "digital_id": [
+       "cph 3f03738 //hdl.loc.gov/loc.pnp/cph.3f03738"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+        "title": "Screen prints--Color--1930-1940."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.&co=wpapos",
+        "title": "Theatrical posters--1930-1940."
+       }
+      ],
+      "genre": [
+       "Theatrical posters--1930-1940",
+       "Screen prints--Color--1930-1940"
+      ],
+      "id": "92500652",
+      "language": [
+       "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/92500652/",
+      "location": [
+       "California"
+      ],
+      "marc": "//www.loc.gov/pictures/item/92500652/marc/",
+      "medium": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print (poster) :",
+      "mediums": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-21 05:38:50",
+      "notes": [
+       "Work Projects Administration Poster Collection (Library of Congress)."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/92500652",
+       "https://www.loc.gov/item/11592537"
+      ],
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=California&co=wpapos",
+        "longitude": "",
+        "title": "California"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-3738 (color film copy slide)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/cph.3f03738"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738r.jpg",
+      "sort_date": "1938",
+      "source_created": "1992-01-11 00:00:00",
+      "source_modified": "2007-10-04 15:40:08",
+      "subject_headings": [
+       "Theatrical productions--California--1930-1940.",
+       "California"
+      ],
+      "subjects": [
+       "Theatrical productions--California--1930-1940"
+      ],
+      "summary": "Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738_150px.jpg",
+      "title": "\"Alien corn\" by Sidney Howard"
+     },
+     "language": [
+      "english"
+     ],
+     "latlong": [
+      9.93333,
+      -84.06667
+     ],
+     "location": [
+      "california"
+     ],
+     "location_str": "",
+     "locations": [
+      [
+       {
+        "geometry": [
+         "type",
+         "coordinates"
+        ],
+        "properties": [
+         "is_composite",
+         "name",
+         "area",
+         "importance",
+         "is_primary",
+         "alternate",
+         "id",
+         "admin",
+         "feature_code",
+         "feature_code_name",
+         "timeframe",
+         "uris",
+         "population"
+        ],
+        "type": "Feature"
+       }
+      ]
+     ],
+     "lonlat": [
+      -84.06667,
+      9.93333
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "http://www.loc.gov/item/92500652",
+      "2007-10-04t15:40:08",
+      "http://www.loc.gov/item/11592537",
+      "92500652"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/92500652",
+      "http://www.loc.gov/item/11592537"
+     ],
+     "number_lccn": [
+      "92500652"
+     ],
+     "number_source_modified": [
+      "2007-10-04t15:40:08"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "prints and photographs division",
+      "american memory",
+      "prints & photographs online catalog (library of congress)",
+      "catalog",
+      "by the people, for the people: posters from the wpa, 1936-1943",
+      "posters: wpa posters"
+     ],
+     "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=92500652&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "color film copy slide",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03738_150px.jpg",
+       "url": "https://www.loc.gov/resource/cph.3f03738/"
+      }
+     ],
+     "shelf_id": "POS - WPA - CA .01 .A534, no. 1 (B size) [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "color",
+      "california",
+      "theatrical productions",
+      "screen prints",
+      "theatrical posters"
+     ],
+     "timestamp": "2023-01-04T16:11:56.156Z",
+     "title": "\"Alien corn\" by Sidney Howard",
+     "type": [
+      "still image"
+     ],
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/92500652/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98517009/",
+      "http://www.loc.gov/item/98517009/",
+      "http://www.loc.gov/pictures/item/98517009/",
+      "https://hdl.loc.gov/loc.pnp/cph.3f05505",
+      "http://www.loc.gov/resource/cph.3f05505/",
+      "http://lccn.loc.gov/98517009"
+     ],
+     "campaigns": [],
+     "contributor": [
+      "federal theatre project (u.s.)",
+      "howard, sidney coe"
+     ],
+     "date": "1938-01-01",
+     "description": [
+      "1 print (poster) : silkscreen, color. | Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T23:01:17.851Z",
+     "group": [
+      "wpapos",
+      "catalog-split-07",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-07",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/98517009/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505_150px.jpg#h=150&w=100",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505t.gif#h=150&w=100",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505r.jpg#h=640&w=425",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505v.jpg#h=1024&w=680"
+     ],
+     "index": 4,
+     "item": {
+      "call_number": "POS - WPA - CA .01 .A534, no. 2 (D size) [P&P]",
+      "contributor_names": [
+       "Howard, Sidney Coe, 1891-1939.,  ",
+       "Federal Theatre Project (U.S.), sponsor "
+      ],
+      "contributors": [
+       "Howard, Sidney Coe, 1891-1939.",
+       "Federal Theatre Project (U.S.), sponsor."
+      ],
+      "control_number": "98517009",
+      "created": "2016-04-20 04:14:45",
+      "created_published": "[Los Angeles : Federal Art Project, 1938]",
+      "created_published_date": "1938]",
+      "creators": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Howard%2C%20Sidney%20Coe%2C%201891-1939.&co=wpapos",
+        "role": "",
+        "title": "Howard, Sidney Coe, 1891-1939."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29&co=wpapos",
+        "role": "sponsor",
+        "title": "Federal Theatre Project (U.S.)"
+       }
+      ],
+      "date": "1938]",
+      "digital_id": [
+       "cph 3f05505 //hdl.loc.gov/loc.pnp/cph.3f05505"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+        "title": "Screen prints--Color--1930-1940."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.&co=wpapos",
+        "title": "Theatrical posters--1930-1940."
+       }
+      ],
+      "genre": [
+       "Theatrical posters--1930-1940",
+       "Screen prints--Color--1930-1940"
+      ],
+      "id": "98517009",
+      "language": [
+       "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/98517009/",
+      "location": [
+       "California"
+      ],
+      "marc": "//www.loc.gov/pictures/item/98517009/marc/",
+      "medium": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print (poster) :",
+      "mediums": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-20 04:14:45",
+      "notes": [
+       "Work Projects Administration Poster Collection (Library of Congress)."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/98517009",
+       "https://www.loc.gov/item/11723350"
+      ],
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=California&co=wpapos",
+        "longitude": "",
+        "title": "California"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-5505 (color film copy slide)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/cph.3f05505"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505r.jpg",
+      "sort_date": "1938",
+      "source_created": "1998-10-07 00:00:00",
+      "source_modified": "2007-10-04 15:40:53",
+      "subject_headings": [
+       "Theatrical productions--California--1930-1940.",
+       "California"
+      ],
+      "subjects": [
+       "Theatrical productions--California--1930-1940"
+      ],
+      "summary": "Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505_150px.jpg",
+      "title": "\"Alien corn\" by Sidney Howard"
+     },
+     "language": [
+      "english"
+     ],
+     "latlong": [
+      9.93333,
+      -84.06667
+     ],
+     "location": [
+      "california"
+     ],
+     "location_str": "",
+     "locations": [
+      [
+       {
+        "geometry": [
+         "type",
+         "coordinates"
+        ],
+        "properties": [
+         "is_composite",
+         "name",
+         "area",
+         "importance",
+         "is_primary",
+         "alternate",
+         "id",
+         "admin",
+         "feature_code",
+         "feature_code_name",
+         "timeframe",
+         "uris",
+         "population"
+        ],
+        "type": "Feature"
+       }
+      ]
+     ],
+     "lonlat": [
+      -84.06667,
+      9.93333
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "2007-10-04t15:40:53",
+      "98517009",
+      "http://www.loc.gov/item/11723350",
+      "http://www.loc.gov/item/98517009"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/98517009",
+      "http://www.loc.gov/item/11723350"
+     ],
+     "number_lccn": [
+      "98517009"
+     ],
+     "number_source_modified": [
+      "2007-10-04t15:40:53"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "prints and photographs division",
+      "american memory",
+      "prints & photographs online catalog (library of congress)",
+      "catalog",
+      "by the people, for the people: posters from the wpa, 1936-1943",
+      "posters: wpa posters"
+     ],
+     "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98517009&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "color film copy slide",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05505_150px.jpg",
+       "url": "https://www.loc.gov/resource/cph.3f05505/"
+      }
+     ],
+     "shelf_id": "POS - WPA - CA .01 .A534, no. 2 (D size) [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "color",
+      "california",
+      "theatrical productions",
+      "screen prints",
+      "theatrical posters"
+     ],
+     "timestamp": "2023-01-04T16:12:42.837Z",
+     "title": "\"Alien corn\" by Sidney Howard",
+     "type": [
+      "still image"
+     ],
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/98517009/"
+    },
+    {
+     "access_restricted": false,
+     "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98519427/",
+      "https://hdl.loc.gov/loc.pnp/cph.3f05722",
+      "http://www.loc.gov/item/98519427/",
+      "http://www.loc.gov/pictures/item/98519427/",
+      "https://hdl.loc.gov/loc.pnp/cph.3f05721",
+      "http://www.loc.gov/resource/cph.3f05721/",
+      "http://www.loc.gov/resource/cph.3f05722/",
+      "http://lccn.loc.gov/98519427"
+     ],
+     "campaigns": [],
+     "contributor": [
+      "federal theatre project (u.s.)",
+      "howard, sidney coe"
+     ],
+     "date": "1938-01-01",
+     "description": [
+      "1 print (poster) : silkscreen, color. | Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn."
+     ],
+     "digitized": true,
+     "extract_timestamp": "2021-09-01T23:01:19.853Z",
+     "group": [
+      "wpapos",
+      "catalog-split-13",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-13",
+      "main-catalog"
+     ],
+     "hassegments": false,
+     "id": "http://www.loc.gov/item/98519427/",
+     "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721_150px.jpg#h=101&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721t.gif#h=101&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721r.jpg#h=433&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721v.jpg#h=692&w=1024"
+     ],
+     "index": 5,
+     "item": {
+      "call_number": "POS - WPA - CA .01 .A534, no. 3 (H size) [P&P]",
+      "contributor_names": [
+       "Howard, Sidney Coe, 1891-1939.,  ",
+       "Federal Theatre Project (U.S.), sponsor "
+      ],
+      "contributors": [
+       "Howard, Sidney Coe, 1891-1939.",
+       "Federal Theatre Project (U.S.), sponsor."
+      ],
+      "control_number": "98519427",
+      "created": "2016-04-20 09:56:00",
+      "created_published": "[California : Federal Art Project, 1938]",
+      "created_published_date": "1938]",
+      "creators": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Howard%2C%20Sidney%20Coe%2C%201891-1939.&co=wpapos",
+        "role": "",
+        "title": "Howard, Sidney Coe, 1891-1939."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Theatre%20Project%20%28U.S.%29&co=wpapos",
+        "role": "sponsor",
+        "title": "Federal Theatre Project (U.S.)"
+       }
+      ],
+      "date": "1938]",
+      "digital_id": [
+       "cph 3f05721 //hdl.loc.gov/loc.pnp/cph.3f05721",
+       "cph 3f05722 //hdl.loc.gov/loc.pnp/cph.3f05722"
+      ],
+      "display_offsite": true,
+      "format": [
+       "still image"
+      ],
+      "formats": [
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+        "title": "Screen prints--Color--1930-1940."
+       },
+       {
+        "link": "//www.loc.gov/pictures/related/?fi=format&q=Theatrical%20posters--1930-1940.&co=wpapos",
+        "title": "Theatrical posters--1930-1940."
+       }
+      ],
+      "genre": [
+       "Theatrical posters--1930-1940",
+       "Screen prints--Color--1930-1940"
+      ],
+      "id": "98519427",
+      "language": [
+       "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/98519427/",
+      "location": [
+       "California"
+      ],
+      "marc": "//www.loc.gov/pictures/item/98519427/marc/",
+      "medium": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print (poster) :",
+      "mediums": [
+       "1 print (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-20 09:56:01",
+      "notes": [
+       "Work Projects Administration Poster Collection (Library of Congress)."
+      ],
+      "number_former_id": [
+       "https://www.loc.gov/item/98519427",
+       "https://www.loc.gov/item/11725545"
+      ],
+      "place": [
+       {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=California&co=wpapos",
+        "longitude": "",
+        "title": "California"
+       }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-5721 (color film copy slide of top half)\nLC-USZC2-5722 (color film copy slide of bottom half)",
+      "resource_links": [
+       "//hdl.loc.gov/loc.pnp/cph.3f05721",
+       "//hdl.loc.gov/loc.pnp/cph.3f05722"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721r.jpg",
+      "sort_date": "1938",
+      "source_created": "1998-12-03 00:00:00",
+      "source_modified": "2007-10-04 15:41:21",
+      "subject_headings": [
+       "Theatrical productions--California--1930-1940.",
+       "Ocean liners--1930-1940.",
+       "Corn--1930-1940.",
+       "California"
+      ],
+      "subjects": [
+       "Theatrical productions--California--1930-1940",
+       "Ocean liners--1930-1940",
+       "Corn--1930-1940"
+      ],
+      "summary": "Poster for Federal Theatre Project presentation of \"Alien Corn\" at the Mayan Theatre, showing a ship on the horizon and stalks of corn.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721_150px.jpg",
+      "title": "\"Alien corn\" by Sidney Howard"
+     },
+     "language": [
+      "english"
+     ],
+     "latlong": [
+      9.93333,
+      -84.06667
+     ],
+     "location": [
+      "california"
+     ],
+     "location_str": "",
+     "locations": [
+      [
+       {
+        "geometry": [
+         "type",
+         "coordinates"
+        ],
+        "properties": [
+         "is_composite",
+         "name",
+         "area",
+         "importance",
+         "is_primary",
+         "alternate",
+         "id",
+         "admin",
+         "feature_code",
+         "feature_code_name",
+         "timeframe",
+         "uris",
+         "population"
+        ],
+        "type": "Feature"
+       }
+      ]
+     ],
+     "lonlat": [
+      -84.06667,
+      9.93333
+     ],
+     "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+     ],
+     "number": [
+      "http://www.loc.gov/item/11725545",
+      "2007-10-04t15:41:21",
+      "98519427",
+      "http://www.loc.gov/item/98519427"
+     ],
+     "number_former_id": [
+      "http://www.loc.gov/item/98519427",
+      "http://www.loc.gov/item/11725545"
+     ],
+     "number_lccn": [
+      "98519427"
+     ],
+     "number_source_modified": [
+      "2007-10-04t15:41:21"
+     ],
+     "online_format": [
+      "image"
+     ],
+     "original_format": [
+      "photo, print, drawing"
+     ],
+     "partof": [
+      "prints and photographs division",
+      "american memory",
+      "prints & photographs online catalog (library of congress)",
+      "catalog",
+      "by the people, for the people: posters from the wpa, 1936-1943",
+      "posters: wpa posters"
+     ],
+     "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98519427&st=gallery&sb=call_number#focus"
+     },
+     "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+     "resources": [
+      {
+       "caption": "color film copy slide of top half",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05721_150px.jpg",
+       "url": "https://www.loc.gov/resource/cph.3f05721/"
+      },
+      {
+       "caption": "color film slide of bottom half",
+       "files": 1,
+       "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05700/3f05722_150px.jpg",
+       "url": "https://www.loc.gov/resource/cph.3f05722/"
+      }
+     ],
+     "shelf_id": "POS - WPA - CA .01 .A534, no. 3 (H size) [P&P]",
+     "site": [
+      "pictures",
+      "catalog"
+     ],
+     "subject": [
+      "color",
+      "california",
+      "theatrical productions",
+      "corn",
+      "ocean liners",
+      "screen prints",
+      "theatrical posters"
+     ],
+     "timestamp": "2023-01-04T16:14:33.240Z",
+     "title": "\"Alien corn\" by Sidney Howard",
+     "type": [
+      "still image"
+     ],
+     "unrestricted": true,
+     "url": "https://www.loc.gov/item/98519427/"
+    }
+   ]
+  }
+ },
+ "item": {
+  "status": 200,
+  "type": "application/json",
+  "bytes": 10941,
+  "body": {
+   "item": {
+    "_version_": 1731571889538596864,
+    "access_restricted": false,
+    "aka": [
+     "http://www.loc.gov/pictures/collection/pgz/item/2002696416/",
+     "http://www.loc.gov/item/2002696416/",
+     "http://www.loc.gov/pictures/item/2002696416/",
+     "https://hdl.loc.gov/loc.pnp/ppmsc.08045",
+     "http://www.loc.gov/resource/ppmsc.08045/",
+     "http://lccn.loc.gov/2002696416"
+    ],
+    "call_number": "LOT 13415, no. 067 [item] [P&P]",
+    "campaigns": [],
+    "control_number": "",
+    "created": "2016-04-20 08:36:54",
+    "created_published": [
+     "[between ca. 1890 and ca. 1900]."
+    ],
+    "created_published_date": "[between ca. 1890 and ca. 1900].",
+    "date": "1890-01-01",
+    "description": [
+     "1 photomechanical print : photochrom, color."
+    ],
+    "digital_id": [
+     "ppmsc 08045 //hdl.loc.gov/loc.pnp/ppmsc.08045"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T22:59:37.491Z",
+    "extract_urls": [
+     "http://www.loc.gov/pictures/collection/pgz/item/2002696416/#pgz",
+     "http://lccn.loc.gov/2002696416#catalog-split-04"
+    ],
+    "format": [
+     {
+      "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+     }
+    ],
+    "format_headings": [
+     "Photochrom prints--Color--1890-1900."
+    ],
+    "genre": [
+     "Photochrom prints--Color--1890-1900"
+    ],
+    "group": [
+     "pgz",
+     "catalog-split-04",
+     "catalog",
+     "photochrom",
+     "main-catalog-split-04",
+     "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2002696416/",
+    "image_url": [
+     "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg#h=111&w=150",
+     "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045t.gif#h=111&w=150",
+     "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045r.jpg#h=474&w=640",
+     "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045v.jpg#h=758&w=1024"
+    ],
+    "index": 1,
+    "item": {
+     "call_number": "LOT 13415, no. 067 [item] [P&P]",
+     "control_number": "2002696416",
+     "created": "2016-04-20 08:36:54",
+     "created_published": "[between ca. 1890 and ca. 1900].",
+     "created_published_date": "[between ca. 1890 and ca. 1900].",
+     "date": "[between ca. 1890 and ca. 1900].",
+     "digital_id": [
+      "ppmsc 08045 //hdl.loc.gov/loc.pnp/ppmsc.08045"
+     ],
+     "display_offsite": true,
+     "format": [
+      "still image"
+     ],
+     "formats": [
+      {
+       "link": "//www.loc.gov/pictures/related/?fi=format&q=Photochrom%20prints--Color--1890-1900.&co=pgz",
+       "title": "Photochrom prints--Color--1890-1900."
+      }
+     ],
+     "genre": [
+      "Photochrom prints--Color--1890-1900"
+     ],
+     "id": "2002696416",
+     "link": "//www.loc.gov/pictures/item/2002696416/",
+     "marc": "//www.loc.gov/pictures/item/2002696416/marc/",
+     "medium": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "medium_brief": "1 photomechanical print :",
+     "mediums": [
+      "1 photomechanical print : photochrom, color."
+     ],
+     "modified": "2016-04-20 08:36:54",
+     "notes": [
+      "Title from the Detroit Publishing Co., Catalogue J foreign section, Detroit, Mich. : Detroit Publishing Company, 1905.",
+      "Print no. \"10332\".",
+      "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+      "Forms part of: Views of the British Isles, in the Photochrom print collection."
+     ],
+     "number_former_id": [
+      "https://www.loc.gov/item/2002696416",
+      "https://www.loc.gov/item/12679004"
+     ],
+     "part_of": "Views of the British Isles",
+     "place": [
+      {
+       "latitude": "",
+       "link": "//www.loc.gov/pictures/related/?fi=place&q=England--Brighton&co=pgz",
+       "longitude": "",
+       "title": "England--Brighton"
+      }
+     ],
+     "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+     "reproduction_number": "LC-DIG-ppmsc-08045 (digital file from original)",
+     "resource_links": [
+      "//hdl.loc.gov/loc.pnp/ppmsc.08045"
+     ],
+     "rights_advisory": "No known restrictions on reproduction.",
+     "rights_information": "No known restrictions on reproduction.",
+     "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg",
+     "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045r.jpg",
+     "sort_date": "1890",
+     "source_collection": [
+      "Views of the British Isles"
+     ],
+     "source_created": "2002-02-14 00:00:00",
+     "source_modified": "2013-01-19 10:22:28",
+     "subject_headings": [
+      "England--Brighton.",
+      "England--Brighton"
+     ],
+     "subjects": [
+      "England--Brighton"
+     ],
+     "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg",
+     "title": "[Aquarium, Brighton, England]"
+    },
+    "language": [
+     "english"
+    ],
+    "languages": [
+     {
+      "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+     }
+    ],
+    "latlong": [
+     50.8283333333,
+     -0.139444444444
+    ],
+    "library_of_congress_control_number": "2002696416",
+    "link": "//www.loc.gov/pictures/item/2002696416/",
+    "location": [
+     "england",
+     "brighton"
+    ],
+    "location_city": [
+     "brighton"
+    ],
+    "location_country": [
+     "england"
+    ],
+    "location_str": "Brighton",
+    "locations": [
+     {
+      "brighton": "https://www.loc.gov/search/?fa=location:brighton&fo=json"
+     },
+     {
+      "england": "https://www.loc.gov/search/?fa=location:england&fo=json"
+     }
+    ],
+    "locations_city": [
+     {
+      "brighton": "https://www.loc.gov/search/?fa=location_city:brighton&fo=json"
+     }
+    ],
+    "locations_country": [
+     {
+      "england": "https://www.loc.gov/search/?fa=location_country:england&fo=json"
+     }
+    ],
+    "locations_str": [
+     {
+      "Brighton": "https://www.loc.gov/search/?fa=location_str:Brighton&fo=json"
+     }
+    ],
+    "lonlat": [
+     -0.139444444444,
+     50.8283333333
+    ],
+    "marc": "//www.loc.gov/pictures/item/2002696416/marc/",
+    "medium": [
+     "1 photomechanical print : photochrom, color."
+    ],
+    "medium_brief": "1 photomechanical print :",
+    "mime_type": [
+     "image/gif",
+     "image/jpg",
+     "image/tif"
+    ],
+    "modified": "2016-04-20 08:36:54",
+    "notes": [
+     "Title from the Detroit Publishing Co., Catalogue J foreign section, Detroit, Mich. : Detroit Publishing Company, 1905.",
+     "Print no. \"10332\".",
+     "More information about the Photochrom Print Collection is available at http://hdl.loc.gov/loc.pnp/pp.pgz",
+     "Forms part of: Views of the British Isles, in the Photochrom print collection."
+    ],
+    "number": [
+     "http://www.loc.gov/item/12679004",
+     "http://www.loc.gov/item/2002696416",
+     "2002696416",
+     "2013-01-19t10:22:28"
+    ],
+    "number_former_id": [
+     "http://www.loc.gov/item/2002696416",
+     "http://www.loc.gov/item/12679004"
+    ],
+    "number_lccn": [
+     "2002696416"
+    ],
+    "number_source_modified": [
+     "2013-01-19t10:22:28"
+    ],
+    "online_format": [
+     "image"
+    ],
+    "original_format": [
+     "photo, print, drawing"
+    ],
+    "other_formats": [
+     {
+      "label": "MARCXML Record",
+      "link": "https://lccn.loc.gov/2002696416/marcxml"
+     },
+     {
+      "label": "MODS Record",
+      "link": "https://lccn.loc.gov/2002696416/mods"
+     },
+     {
+      "label": "Dublin Core Record",
+      "link": "https://lccn.loc.gov/2002696416/dc"
+     }
+    ],
+    "partof": [
+     {
+      "count": 1119,
+      "title": "lot 13415",
+      "url": "https://www.loc.gov/search/?fa=partof:lot+13415&fo=json"
+     },
+     {
+      "count": 7495,
+      "title": "photochrom prints",
+      "url": "https://www.loc.gov/collections/photochrom-prints/?fo=json"
+     },
+     {
+      "count": 906709,
+      "title": "prints & photographs online catalog (library of congress)",
+      "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+     },
+     {
+      "count": 1162056,
+      "title": "prints and photographs division",
+      "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+     },
+     {
+      "count": 1579956,
+      "title": "catalog",
+      "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+     }
+    ],
+    "place": [
+     {
+      "latitude": "",
+      "link": "//www.loc.gov/pictures/related/?fi=place&q=England--Brighton&co=pgz",
+      "longitude": "",
+      "title": "England--Brighton"
+     }
+    ],
+    "related": {
+     "group_record": "//www.loc.gov/pictures/search/?q=LOT 13415&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+     "neighbors": "//www.loc.gov/pictures/related/?&co=pgz&pk=2002696416&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+     "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsc-08045 (digital file from original)",
+    "reproductions": [],
+    "resource_links": [
+     "//hdl.loc.gov/loc.pnp/ppmsc.08045"
+    ],
+    "resources": [
+     {
+      "caption": "digital file from  original",
+      "files": 1,
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg",
+      "url": "https://www.loc.gov/resource/ppmsc.08045/"
+     }
+    ],
+    "rights": [
+     "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/244_phot.html\">Photochrom Collection - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on reproduction.",
+    "rights_information": "No known restrictions on reproduction.",
+    "score": 19.48972,
+    "shard": "00",
+    "shelf_id": "LOT 13415, no. 067 [item] [P&P]",
+    "site": [
+     "pictures",
+     "catalog"
+    ],
+    "sort_date": "1890",
+    "source_collection": "Views of the British Isles",
+    "source_created": "2002-02-14 00:00:00",
+    "source_modified": "2013-01-19 10:22:28",
+    "subject": [
+     "color",
+     "england",
+     "photochrom prints",
+     "brighton"
+    ],
+    "subject_headings": [
+     "England--Brighton"
+    ],
+    "subjects": [
+     {
+      "brighton": "https://www.loc.gov/search/?fa=subject:brighton&fo=json"
+     },
+     {
+      "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+     },
+     {
+      "england": "https://www.loc.gov/search/?fa=subject:england&fo=json"
+     },
+     {
+      "photochrom prints": "https://www.loc.gov/search/?fa=subject:photochrom+prints&fo=json"
+     }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg",
+    "timestamp": "2022-04-30T21:53:57.642Z",
+    "title": "[Aquarium, Brighton, England]",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2002696416/"
+   },
+   "resources": [
+    {
+     "caption": "digital file from  original",
+     "files": [
+      [
+       {
+        "height": 0,
+        "levels": 1,
+        "mimetype": "image/tiff",
+        "size": 29906618,
+        "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsc/08000/08045u.tif",
+        "width": 0
+       },
+       {
+        "height": 111,
+        "levels": 1,
+        "mimetype": "image/jpeg",
+        "size": 5174,
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg",
+        "width": 150
+       },
+       {
+        "height": 111,
+        "levels": 1,
+        "mimetype": "image/gif",
+        "size": 13897,
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045t.gif",
+        "width": 150
+       },
+       {
+        "height": 474,
+        "levels": 1,
+        "mimetype": "image/jpeg",
+        "size": 78179,
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045r.jpg",
+        "width": 640
+       },
+       {
+        "height": 758,
+        "levels": 1,
+        "mimetype": "image/jpeg",
+        "size": 199142,
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045v.jpg",
+        "width": 1024
+       }
+      ]
+     ],
+     "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/08000/08045_150px.jpg",
+     "url": "https://www.loc.gov/resource/ppmsc.08045/"
+    }
+   ]
+  }
+ },
+ "image": {
+  "status": 200,
+  "type": "image/jpeg",
+  "bytes": 78179
+ }
+}
