@@ -1,0 +1,36 @@
+name: Check the cards
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 7 * * 1'
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check the card file
+        if: github.event_name != 'schedule'
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          git show "$BEFORE:cards.json" > /tmp/old.json 2>/dev/null || : > /tmp/old.json
+          python3 tools/check_cards.py /tmp/old.json
+      - name: Weekly supply check
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/check_cards.py --supply 30 > /tmp/report.txt || {
+            cat /tmp/report.txt
+            title="The postcard app needs new cards"
+            if [ "$(gh issue list --state open --search "$title in:title" --json number --jq length)" = 0 ]; then
+              gh issue create --title "$title" --body-file /tmp/report.txt
+            fi
+          }
