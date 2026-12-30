@@ -9,7 +9,7 @@ Check `privacy.html` whenever the app starts storing or sending something new.
 The app reads `cards.json` for its cards and their order, and shows the next one each day at midnight UTC. Pictures are in `cards/`.
 
 - Only add to the end of `order`. Moving or removing a card shifts everyone's calendar.
-- `anchor` is the day of the first card. Set it once, at launch.
+- `anchor` is the day of the first card. On launch day, set it and turn on `LAUNCHED` in `tools/check_cards.py`. Until then, cards and dates can change freely.
 - Stories say only what the Library of Congress record or essays say, or what is plain to see in the picture. When in doubt, leave it out.
-- GitHub checks every change (`tools/check_cards.py`), and opens an issue when fewer than 30 days of cards are left.
+- GitHub checks every change (`tools/check_cards.py`), and after launch, opens an issue when fewer than 30 days of cards are left.
 - The Library's catalogue, the stories and the picture trimming live on the `collector` branch.

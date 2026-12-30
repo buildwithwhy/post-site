@@ -9,6 +9,7 @@ import os
 import sys
 
 SITE = "https://post.hopperlace.tech/"
+LAUNCHED = False  # set to True on launch day: from then on, existing days are locked and the supply is watched
 TEXT = ["id", "title", "place", "region", "dateDisplay", "era", "creator", "medium", "kind", "collection", "display", "large", "lccn", "sourceUrl",
         "institution", "collectionName", "rightsStatement", "rightsUrl", "creditLine", "context", "contextBasis"]
 
@@ -37,7 +38,7 @@ def problems(feed, old, today):
                 found.append(f"{i.get('id')}: {path} is not a JPEG")
     if old:
         was = old["schedule"]
-        if datetime.date.fromisoformat(was["anchor"]) <= today:  # the calendar has started
+        if LAUNCHED and datetime.date.fromisoformat(was["anchor"]) <= today:  # the calendar has started
             if was["anchor"] != feed["schedule"]["anchor"]:
                 found.append("the start date changed after the calendar began")
             if order[:len(was["order"])] != was["order"]:
@@ -52,13 +53,13 @@ def main():
     old = json.load(open(args[0])) if args and os.path.getsize(args[0]) else None
     found, left = problems(json.load(open("cards.json")), old, datetime.datetime.now(datetime.timezone.utc).date())
     print(f"{left} days of cards from today, including today")
-    if left < 1:
+    if LAUNCHED and left < 1:
         found.append("the cards have run out, so the app is repeating old ones")
     for f in found:
         print("PROBLEM:", f)
     if found:
         sys.exit(1)
-    if supply and left < supply:
+    if LAUNCHED and supply and left < supply:
         sys.exit(2)
 
 
