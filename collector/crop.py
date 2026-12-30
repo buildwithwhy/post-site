@@ -13,6 +13,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOXES = json.load(open(f"{HERE}/crops.json"))
+EXACT = {"97502889"}  # box already sits on the printed panel, inside a white paper edge
 EXTRA = json.load(open(f"{HERE}/trims.json")) if os.path.exists(f"{HERE}/trims.json") else {}
 
 
@@ -70,7 +71,7 @@ def crop(lccn):
     if lccn in BOXES:
         l, t, r, b = (v * s for v, s in zip(BOXES[lccn], (w, h, w, h)))
         dy, dx = (b - t) * 0.06, (r - l) * 0.06
-        reach = 9
+        reach = 3 if lccn in EXACT else 9
         L = side(img, l, t + dy, b - dy, reach)
         R = side(img, r, t + dy, b - dy, reach)
         turned = img.transpose(1, 0, 2)
