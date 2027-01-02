@@ -36,6 +36,8 @@ def problems(feed, old, today):
                 found.append(f"{i.get('id')}: picture is not in this repository: {url}")
             elif open(path, "rb").read(3) != b"\xff\xd8\xff":
                 found.append(f"{i.get('id')}: {path} is not a JPEG")
+        if i.get("id") in order and not all(os.path.isfile(f"c/{i.get('id')}/{f}") for f in ("index.html", "card.jpg")):
+            found.append(f"{i.get('id')}: no page for sending it. Run tools/make_send_pages.py")
     if old:
         was = old["schedule"]
         if LAUNCHED and datetime.date.fromisoformat(was["anchor"]) <= today:  # the calendar has started
