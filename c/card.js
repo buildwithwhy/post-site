@@ -75,7 +75,7 @@
     $('turn').hidden = true; $('reply').hidden = false; $('reply').textContent = 'Write a postcard';
     card.disabled = true;
   }
-  const read = () => { const over = !card.classList.contains('over'); turn(over); if (over) { $('turn').hidden = true; $('reply').hidden = false; } };
+  const read = () => { const over = !card.classList.contains('over'); turn(over); if (over) { $('turn').hidden = true; $('reply').hidden = false; $('nudge').hidden = false; } };
   card.onclick = () => { if (!card.disabled) read(); };
   $('turn').onclick = () => { read(); };
 
@@ -116,15 +116,17 @@
   };
   for (const id of ['message', 'to', 'from']) { $(id).oninput = () => { turn(true); refresh(); }; }
   const link = () => location.origin + '/c/' + picked.id + '/#' + pack(draft());
-  const copy = async () => { try { await navigator.clipboard.writeText(link()); $('done').textContent = 'Link copied. Paste it into a message.'; } catch { $('done').textContent = 'Press and hold this link to copy it: ' + link(); } };
+  const copy = async () => { try { await navigator.clipboard.writeText(link()); $('done').textContent = 'Link copied. Paste it into a message.'; $('nudge-sent').hidden = false; } catch { $('done').textContent = 'Press and hold this link to copy it: ' + link(); } };
   $('copy').onclick = copy;
   $('write').onsubmit = async e => {
     e.preventDefault();
     if (!draft().message) return;
     $('copy').hidden = false;
     if (!navigator.share) return copy();
-    try { await navigator.share({ url: link() }); $('done').textContent = 'Off it goes!'; }
+    try { await navigator.share({ url: link() }); $('done').textContent = 'Off it goes!'; $('nudge-sent').hidden = false; }
     catch (err) { if (err.name !== 'AbortError') copy(); }
   };
+  // The message lives in the address after "#", so scroll without touching the address.
+  for (const id of ['nudge', 'nudge-sent']) $(id).onclick = e => { e.preventDefault(); $('app').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
   window.addEventListener('hashchange', () => location.reload());
 }

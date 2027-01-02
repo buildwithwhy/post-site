@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.png">
 <link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="/c/card.css">
+<link rel="stylesheet" href="/c/card.css?v=2">
 </head>
 <body>
 <main class="wrap">
@@ -29,13 +29,13 @@
 <span class="face pic"><img id="front" alt="The Balloon Station, Spitsbergen"></span>
 <span class="face back"><span class="msg" id="msg"></span><span class="addr" id="addr"></span></span>
 </span></button></div>
-<div class="go" id="go"><button class="btn" id="turn" type="button">Turn it over</button><button class="btn" id="reply" type="button" hidden>Write back</button></div>
+<div class="go" id="go"><button class="btn" id="turn" type="button">Turn it over</button><button class="btn" id="reply" type="button" hidden>Write back</button><a class="nudge" id="nudge" href="#app" hidden><img src="/icon.png" alt="" width="44" height="44"><span><b>Get a card like this every day</b>See the app, coming soon</span></a></div>
 <form class="write" id="write" hidden>
 <fieldset><legend>Pick a picture</legend><div class="pics" id="pics"></div></fieldset>
 <div><label for="message">Your message</label><textarea id="message" maxlength="280" placeholder="Saw this and thought of you…"></textarea></div>
 <div class="pair"><div><label for="to">To</label><input id="to" maxlength="40" autocomplete="off"></div><div><label for="from">From</label><input id="from" maxlength="40" autocomplete="off"></div></div>
 <fieldset><legend>Pick a stamp</legend><div class="stamps" id="stamps"></div></fieldset>
-<div class="go"><button class="btn" id="send">Send postcard</button><button class="plain" id="copy" type="button" hidden>Copy the link instead</button><p id="done" role="status"></p>
+<div class="go"><button class="btn" id="send">Send postcard</button><button class="plain" id="copy" type="button" hidden>Copy the link instead</button><p id="done" role="status"></p><a class="nudge" id="nudge-sent" href="#app" hidden><img src="/icon.png" alt="" width="44" height="44"><span><b>Get a card like this every day</b>See the app, coming soon</span></a>
 <p class="small">Your message travels inside the link, so we never see it. Like any postcard, whoever has it can read it.</p></div>
 </form>
 <section class="about" id="about"><h2>The Balloon Station, Spitsbergen</h2><p class="date">Danskøya, Svalbard, Norway · 1896 or 1897</p>
@@ -43,9 +43,9 @@
 <p class="small">Photographer not recorded. Library of Congress, Prints &amp; Photographs Division, Photochrom Print Collection. <a href="https://www.loc.gov/item/2001700731/">See it at the Library</a></p></section>
 <noscript><p class="sub">This postcard needs JavaScript to open.</p></noscript>
 </main>
-<section class="app"><div class="wrap"><h2>A new card every day</h2><p>Post from Another Time brings you one vintage postcard a day, with its story. Coming soon to iPhone and Android.</p></div></section>
+<section class="app" id="app"><div class="wrap"><img src="/icon.png" alt="" width="92" height="92"><div><h2>Get a card like this every day</h2><p>Post from Another Time brings you one vintage postcard a day, with its story. Keep the ones you love and send them to friends.</p></div><div class="get"><a class="btn" href="/">See the app</a><span>Coming soon to iPhone and Android</span></div></div></section>
 <footer class="wrap">Made by Hopperlace Ltd. <a href="/">About the app</a> · <a href="/privacy.html">Privacy</a></footer>
 <script type="application/json" id="card-data">{"id": "andree-balloon-station", "title": "The Balloon Station, Spitsbergen", "ar": 1.342}</script>
-<script src="/c/card.js"></script>
+<script src="/c/card.js?v=2"></script>
 </body>
 </html>

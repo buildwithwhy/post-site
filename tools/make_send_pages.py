@@ -1,4 +1,4 @@
-"""Makes the page and preview picture for sending each card. Run: python3 tools/make_send_pages.py
+"""Makes the page and preview picture for sending each card. Run: python3 tools/make_send_pages.py [--pictures to redo the pictures too]
 
 c/<id>/index.html  what someone sees when they're sent that card
 c/<id>/card.jpg    the picture chat apps show beside the link (1200 x 630)
@@ -7,10 +7,15 @@ c/shapes.json      each card's width divided by its height
 import html
 import json
 import os
+import sys
 
 from PIL import Image, ImageDraw, ImageFilter
 
 SITE = "https://post.hopperlace.tech"
+
+# On launch day, fill these in and run this again: every page then gets download buttons.
+APP_STORE = ""  # https://apps.apple.com/app/id6855287952
+GOOGLE_PLAY = ""  # https://play.google.com/store/apps/details?id=ai.hopperlace.postfromanothertime
 
 
 def shape(img):
@@ -43,19 +48,32 @@ def preview(img, ratio, path):
 PAGE = open("tools/send_page.html").read()
 
 
+def app_parts():
+    """The download buttons, or what stands in for them until the app is out."""
+    links = [(APP_STORE, "Download for iPhone"), (GOOGLE_PLAY, "Download for Android")]
+    get = "".join(f'<a class="btn" href="{u}">{t}</a>' for u, t in links if u)
+    out = bool(get)
+    nudge = lambda ident, hidden: (f'<a class="nudge" id="{ident}" href="#app"{hidden}><img src="/icon.png" alt="" width="44" height="44">'
+                                   f'<span><b>Get a card like this every day</b>{"Download the app" if out else "See the app, coming soon"}</span></a>')
+    return {"GET": get or '<a class="btn" href="/">See the app</a><span>Coming soon to iPhone and Android</span>',
+            "NUDGE": nudge("nudge", " hidden"), "NUDGE_SENT": nudge("nudge-sent", " hidden"),
+            "BANNER": '<meta name="apple-itunes-app" content="app-id=6855287952">\n' if APP_STORE else ""}
+
+
 def main():
-    shapes = {}
+    shapes, parts = {}, app_parts()
     for i in json.load(open("cards.json"))["items"]:
         ident = i["id"]
         os.makedirs(f"c/{ident}", exist_ok=True)
         img = Image.open(f"cards/{ident}.jpg").convert("RGB")
         shapes[ident] = shape(img)
-        preview(img, shapes[ident], f"c/{ident}/card.jpg")
+        if not os.path.exists(f"c/{ident}/card.jpg") or "--pictures" in sys.argv:
+            preview(img, shapes[ident], f"c/{ident}/card.jpg")
         data = json.dumps({"id": ident, "title": i["title"], "ar": shapes[ident]}, ensure_ascii=False).replace("<", "\\u003c")
         e = lambda k: html.escape(i[k])
         page = PAGE
         for key, value in {"URL": f"{SITE}/c/{ident}/", "ID": ident, "TITLE": e("title"), "PLACE": e("place"), "DATE": e("dateDisplay"), "STORY": e("context"),
-                           "CREATOR": e("creator"), "CREDIT": e("creditLine"), "SOURCE": e("sourceUrl"), "DATA": data}.items():
+                           "CREATOR": e("creator"), "CREDIT": e("creditLine"), "SOURCE": e("sourceUrl"), "DATA": data, **parts}.items():
             page = page.replace("{{" + key + "}}", value)
         assert "{{" not in page
         open(f"c/{ident}/index.html", "w").write(page)
