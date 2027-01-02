@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';object-src 'none';base-uri 'none';form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>You’ve got a postcard</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Post from Another Time">
+<meta property="og:title" content="You’ve got a postcard">
+<meta property="og:description" content="Open it to see the picture and turn it over.">
+<meta property="og:url" content="https://post.hopperlace.tech/c/old-maids-cottage/">
+<meta property="og:image" content="https://post.hopperlace.tech/c/old-maids-cottage/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Old Maid&#x27;s Cottage, Lee">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/c/card.css">
+</head>
+<body>
+<main class="wrap">
+<h1 id="title">You’ve got a postcard</h1>
+<p class="sub" id="sub"></p>
+<div class="stage" id="stage"><button class="card" id="card" type="button" aria-label="The picture side of the postcard. Turn it over to read the message."><span>
+<span class="face pic"><img id="front" alt="Old Maid&#x27;s Cottage, Lee"></span>
+<span class="face back"><span class="msg" id="msg"></span><span class="addr" id="addr"></span></span>
+</span></button></div>
+<div class="go" id="go"><button class="btn" id="turn" type="button">Turn it over</button><button class="btn" id="reply" type="button" hidden>Write back</button></div>
+<form class="write" id="write" hidden>
+<fieldset><legend>Pick a picture</legend><div class="pics" id="pics"></div></fieldset>
+<div><label for="message">Your message</label><textarea id="message" maxlength="280" placeholder="Saw this and thought of you…"></textarea></div>
+<div class="pair"><div><label for="to">To</label><input id="to" maxlength="40" autocomplete="off"></div><div><label for="from">From</label><input id="from" maxlength="40" autocomplete="off"></div></div>
+<fieldset><legend>Pick a stamp</legend><div class="stamps" id="stamps"></div></fieldset>
+<div class="go"><button class="btn" id="send">Send postcard</button><button class="plain" id="copy" type="button" hidden>Copy the link instead</button><p id="done" role="status"></p>
+<p class="small">Your message travels inside the link, so we never see it. Like any postcard, whoever has it can read it.</p></div>
+</form>
+<section class="about" id="about"><h2>Old Maid&#x27;s Cottage, Lee</h2><p class="date">Lee, Devon, England · c. 1890–1900</p>
+<p class="story">The catalogue called this a “Swiss cottage”, but the Library identifies it as Old Maid&#x27;s Cottage in Lee, Devon. It dates originally from 1765. Ivy covers its walls, right up to the thatch.</p>
+<p class="small">Photographer not recorded. Library of Congress, Prints &amp; Photographs Division, Photochrom Print Collection. <a href="https://www.loc.gov/item/2002696905/">See it at the Library</a></p></section>
+<noscript><p class="sub">This postcard needs JavaScript to open.</p></noscript>
+</main>
+<section class="app"><div class="wrap"><h2>A new card every day</h2><p>Post from Another Time brings you one vintage postcard a day, with its story. Coming soon to iPhone and Android.</p></div></section>
+<footer class="wrap">Made by Hopperlace Ltd. <a href="/">About the app</a> · <a href="/privacy.html">Privacy</a></footer>
+<script type="application/json" id="card-data">{"id": "old-maids-cottage", "title": "Old Maid's Cottage, Lee", "ar": 1.367}</script>
+<script src="/c/card.js"></script>
+</body>
+</html>
